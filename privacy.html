@@ -218,7 +218,7 @@
         <h2><span class="num">1</span>Information We Collect</h2>
         <p>We collect the following types of information:</p>
         <ul>
-          <li><strong>Location data:</strong> We access your device's GPS location to automatically detect the nearest gas station name and address when you log a fuel purchase. Location is only accessed while you are actively using the app.</li>
+          <li><strong>Location data:</strong> While you are using the app — when Home opens or comes back on screen, and when you log a fuel purchase — we access your device's location to find the nearest fuel station's name and address. Your location at that moment is sent to our server, which asks the Google Places API for nearby stations; it is not stored. Location is never accessed in the background.</li>
           <li><strong>Voice data:</strong> When you use the voice input feature, your spoken words are processed by Apple's Speech Recognition service to convert your fuel purchase statement into text. We do not store your voice recordings.</li>
           <li><strong>Fuel log data:</strong> Fuel purchase entries you create (amount, fuel type, station name, date, gallons, payment method) are stored locally on your device using AsyncStorage.</li>
           <li><strong>Vehicle information:</strong> Vehicle names you add are stored locally on your device.</li>
@@ -231,7 +231,7 @@
       <section id="how-we-use">
         <h2><span class="num">2</span>How We Use Your Information</h2>
         <ul>
-          <li>Location is used solely to identify nearby gas stations via the Google Places API.</li>
+          <li>Location is used solely to identify nearby fuel stations, through the Google Places API and your phone's built-in address lookup.</li>
           <li>Voice input is processed to extract fuel purchase and trip details (amount, fuel type, gallons, miles).</li>
           <li>Fuel log and mileage data is used to display your spending history, statistics, and reports within the app.</li>
           <li>Document photos are used only to display your vehicle documents to you within the app.</li>
@@ -244,7 +244,7 @@
         <h2><span class="num">3</span>Third-Party Services</h2>
         <p>FILRUP uses the following third-party services:</p>
         <ul>
-          <li><strong>Google Places API:</strong> Used to identify nearby gas stations. Subject to Google's Privacy Policy.</li>
+          <li><strong>Google Places API:</strong> Used to identify nearby fuel stations. Subject to Google's Privacy Policy.</li>
           <li><strong>Apple Speech Recognition:</strong> Used to process voice input on iOS. Subject to Apple's Privacy Policy.</li>
           <li><strong>Anthropic Claude API:</strong> Used to parse fuel purchase and trip details from your spoken statements. Your transcript is sent to Anthropic's API for processing. Subject to Anthropic's Privacy Policy.</li>
           <li><strong>Cloudflare Workers:</strong> Our backend is hosted on Cloudflare Workers. Requests are processed securely. Subject to Cloudflare's Privacy Policy.</li>
@@ -267,7 +267,7 @@
       <section id="permissions">
         <h2><span class="num">5</span>Permissions We Request</h2>
         <ul>
-          <li><strong>Location (While Using App):</strong> To detect nearby gas stations automatically.</li>
+          <li><strong>Location (While Using App):</strong> To detect nearby fuel stations automatically.</li>
           <li><strong>Microphone:</strong> To capture your voice when logging fuel purchases or trips by speaking.</li>
           <li><strong>Speech Recognition:</strong> To convert your spoken entries into text for processing.</li>
           <li><strong>Camera:</strong> To photograph your vehicle documents, such as your driver's license, registration, and insurance cards. Photos are stored only on your device.</li>
